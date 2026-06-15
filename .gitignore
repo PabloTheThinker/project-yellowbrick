@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+
+# Generated Project Yellowbrick outputs
+yellowbrick-export/
+yellowbrick-library/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+

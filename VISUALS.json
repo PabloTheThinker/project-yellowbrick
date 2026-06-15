@@ -1,0 +1,100 @@
+{
+  "visuals": [
+    {
+      "title": "Framework Surface Area",
+      "type": "metric",
+      "description": "Shows the major working surfaces currently available in Project Yellowbrick.",
+      "insight": "Yellowbrick now has enough surfaces to function as a real local framework instead of only a document template.",
+      "data": [
+        {
+          "label": "CLI Commands",
+          "value": 7.0
+        },
+        {
+          "label": "MCP Tools",
+          "value": 7.0
+        },
+        {
+          "label": "Export Formats",
+          "value": 3.0
+        },
+        {
+          "label": "Visual Types",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "title": "Creator Understanding Loop",
+      "type": "flow",
+      "description": "Shows how Yellowbrick turns AI building into a readable manual.",
+      "insight": "The framework keeps the creator in the loop by turning build activity into a readable feedback cycle.",
+      "nodes": [
+        "AI changes the project",
+        "Yellowbrick records learning, decisions, checkpoints, and visuals",
+        "Export generates browser reader and PDF",
+        "Creator reads, understands, and redirects the next build step"
+      ]
+    },
+    {
+      "title": "Manual Depth by Artifact",
+      "type": "bar",
+      "description": "Compares which artifacts contribute most to the generated manual.",
+      "insight": "The learning log and visuals carry the most creator-facing understanding.",
+      "data": [
+        {
+          "label": "Road Map",
+          "value": 8.0
+        },
+        {
+          "label": "Decisions",
+          "value": 7.0
+        },
+        {
+          "label": "Learning",
+          "value": 9.0
+        },
+        {
+          "label": "Checkpoints",
+          "value": 6.0
+        },
+        {
+          "label": "Visuals",
+          "value": 8.0
+        }
+      ]
+    },
+    {
+      "title": "Framework Maturity Path",
+      "type": "line",
+      "description": "Shows how the project moved from concept to working framework.",
+      "insight": "The next maturity jump is testing Yellowbrick inside a separate production-style software project.",
+      "data": [
+        {
+          "label": "Name",
+          "value": 1.0
+        },
+        {
+          "label": "Templates",
+          "value": 3.0
+        },
+        {
+          "label": "CLI",
+          "value": 5.0
+        },
+        {
+          "label": "MCP",
+          "value": 7.0
+        },
+        {
+          "label": "Reader",
+          "value": 8.0
+        },
+        {
+          "label": "Visuals",
+          "value": 9.0
+        }
+      ]
+    }
+  ]
+}
